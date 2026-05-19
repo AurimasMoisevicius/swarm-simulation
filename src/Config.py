@@ -1,0 +1,42 @@
+import numpy as np
+
+CELL_SIZE = 40
+
+GRID_SIZE = 20
+SPEED = 12 # cm/s
+SENSOR_RANGE = 3.5 # cm
+
+BLACK_RATIO = 0.5
+
+NEIGHBOR_RANGE = 7 # cm
+
+A_MEAN_TIME = 15
+B_MAX_TIME = 4.5
+
+PHASE_CHANGE_TIMER = 10
+PHASE_TIMER = 2
+
+DBBS_NEIGHBOR_MEMORY_DECAY = 0.5
+DBBS_NEIGHBOR_INFLUENCE = 0.5
+
+WMSR_F = 1
+
+BELIEF_TIMER = 2
+
+H = np.array([
+    [0.1,  0.9],
+    [0.2,  0.8],
+    [0.3,  0.7],
+    [0.4, 0.6],
+    [0.5,  0.5],
+    [0.6, 0.4],
+    [0.7, 0.3],
+    [0.8, 0.2],
+    [0.9, 0.1],
+])
+
+ROBOTS = 20
+BYZANTINE_ROBOTS = 0
+BYZANTINE_HYPOTHESIS = 0
+
+ALGORITHM = "DMVD" # BASE, DC, DMVD, DBBS, WMSR
